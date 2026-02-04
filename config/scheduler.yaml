@@ -1,0 +1,2 @@
+max_jobs: 100
+retry_limit: 3
